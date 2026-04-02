@@ -1,0 +1,5 @@
+{
+  "name": "TruthLens",
+  "description": "AI-powered fake news detection system with user history and real-time analysis.",
+  "requestFramePermissions": []
+}
